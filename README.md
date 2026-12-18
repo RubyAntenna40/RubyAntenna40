@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hey folks, I'm RubyAntenna40 🐛
 
-<!--
-**RubyAntenna40/RubyAntenna40** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer who loves vinyl records and music
 
-Here are some ideas to get you started:
+I'm a frontend developer. One more refactor. Writing from Portland, United States.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Daily drivers
+
+- Julia
+- Lua
+- Python & Django
+- Scala
+- Dart
+- Perl
+- Python, Go & Rust
+
+## Off-screen
+
+- Enjoys game dev and meditation
+- Weekends are for side projects and long walks
+
+## Right now
+
+- 📚 Learning JavaScript and Lua
+- 🔨 Building a parser for an obscure format
+- 🧪 Exploring distributed systems
+
+_Have a good one!_
